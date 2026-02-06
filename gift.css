@@ -1,0 +1,77 @@
+/* Keep your existing body and container styles from the previous step */
+
+.yay-title {
+    font-size: 3rem;
+    color: #e63946;
+    /* Slightly deeper red for the title */
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+/* Gift Box Layout */
+.gift-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.gift-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    height: 120px;
+    background-color: #ff99ac;
+    /* Darker pink for the gift boxes */
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 20px;
+    border: 2px solid #d63384;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gift-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background-color: #ff4d6d;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional: Add a few decorative floating icons like in the video */
+.container::before {
+    content: "❤️";
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    font-size: 2rem;
+}
+
+.container::after {
+    content: "✉️";
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    font-size: 2rem;
+}
+body{
+    background-color:#ff99ac;
+    justify-content: center;
+    align-content: center;
+    display: flex;
+}
+.one{
+    color:black;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top:50px;
+}

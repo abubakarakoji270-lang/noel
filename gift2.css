@@ -1,0 +1,90 @@
+/* Ensure the body background remains the same pink */
+body {
+    background-color: #ffdae0;
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.letter-container {
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+}
+
+/* Notebook Paper Styling */
+.notebook-paper {
+    background-color: #fff9e6;
+    /* Slight off-white/yellowish paper tint */
+    background-image: linear-gradient(#91d1ff 1px, transparent 1px);
+    background-size: 100% 2.5rem;
+    /* Adjusts the spacing of the lines */
+    border-radius: 5px;
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.05);
+    padding: 30px 20px 30px 60px;
+    /* Space for the red margin line */
+    position: relative;
+    min-height: 400px;
+    border: 1px solid #ddd;
+}
+
+/* The Vertical Red Line */
+.red-margin {
+    position: absolute;
+    top: 0;
+    left: 50px;
+    height: 100%;
+    width: 2px;
+    background-color: #ffb3b3;
+}
+
+.letter-content {
+    line-height: 2.5rem;
+    /* Matches the line spacing */
+    color: #333;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+.greeting {
+    font-weight: bold;
+    color: #e63946;
+}
+
+.signature {
+    text-align: right;
+    font-weight: bold;
+    color: #e63946;
+    margin-top: 20px;
+}
+
+.xoxo {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 2rem;
+    color: #ff4d6d;
+    transform: rotate(10deg);
+    font-weight: bold;
+}
+
+/* Decorations */
+.left-cat {
+    position: absolute;
+    bottom: -20px;
+    left: -40px;
+    font-size: 3rem;
+    z-index: 10;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #d63384;
+    text-decoration: underline;
+    font-weight: bold;
+}
